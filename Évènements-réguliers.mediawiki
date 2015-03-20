@@ -1,0 +1,81 @@
+=Évènements réguliers=
+
+{|
+|+ Évènements réguliers
+! Nom et lien !! Lieu !! Date ou mois !! Langue(s)
+|-
+|[https://fosdem.org/ FOSDEM] 
+|Bruxelles, Belgique (jusqu'ici) 
+|début février
+|anglais
+|-
+|[http://www.jdll.org/ Journées du Logiciel Libre (JdLL)]
+|France
+|mars
+|français
+|-
+|[https://chemnitzer.linux-tage.de/ Chemnitz Linux Days / Chemnitzer Linux-Tage]
+|Chemnitz, Allemagne
+|mars
+|anglais, allemand
+|-
+|[http://www.globalaccessibilityawarenessday.org/ Global Accessibility Awareness Day]
+|évènements locaux, intenational
+|mai
+|dépend du lieu de l'évènement local
+|-
+|[https://www.geekopolis.fr/index.php Geekopolis]
+|France
+|mai
+|français
+|-
+|[http://www.linuxtag.org/ LinuxTag Berlin]
+|Berlin, Allemagne
+|mai
+|anglais, allemand
+|-
+|[http://www.passageenseine.org/ Pas Sage en Seine]
+|Paris, France
+|fin juin
+|français
+|-
+|[http://rmll.info/ RMLL]
+|ville francophone, le plus souvent en France
+|début juillet
+|français, anglais
+|-
+|[https://www.guadec.org/ GUADEC, the GNOME Users and Developers European Conference]
+|variable
+|juillet/août
+|anglais
+|-
+|[http://www.froscon.de/en/home/ FrOSCON]
+|Allemagne
+|août
+|anglais, allemand
+|-
+|[http://www.x.org/wiki/Events/ X.org Developers Conference (XDC)]
+|variable
+|octobre?
+|anglais
+|-
+|[http://capitoledulibre.org/ Capitole du libre]
+|France
+|novembre
+|français
+|-
+|[]
+|B
+|C
+|D
+|-
+|[]
+|B
+|C
+|D
+|-
+|[]
+|B
+|C
+|D
+|}
