@@ -64,18 +64,43 @@
 |novembre
 |français
 |-
-|[]
-|B
-|C
-|D
+|[https://fscons.org/ Free Society Conference and Nordic Summit]
+|Göteborg, Suède
+|novembre?
+|anglais
+|-
+|[http://events.ccc.de/congress/ Chaos Communication Congress] (organisé par le [http://www.ccc.de/en/ Chaos Computer Club])
+|Allemagne
+|fin décembre
+|anglais, allemand
+|-
+|[http://ubuntu-party.org/ Ubuntu Partie]
+|Dijon, Lyon, Paris, Sarrebourg
+|plusieurs fois dans l'année
+|français
+|-
+|[http://www.solutionslinux.fr/ Solutions Linux]
+|Paris, France
+|variable
+|français
+|-
+|[http://www.cmsday.fr/ CMSday]
+|France
+|variable?
+|français
+|-
+|[http://www.gnu.org/ghm/upcoming.html GNU Hackers Meeting]
+|variable
+|variable
+|anglais
+|-
+|[http://www.triplea.fr/blog/ Triple A: l'Association des Accros de l'Amiga]
+|variable?
+|variable?
+|français
 |-
 |[]
-|B
-|C
-|D
-|-
-|[]
-|B
-|C
-|D
+|...
+|...
+|...
 |}
